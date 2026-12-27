@@ -1,0 +1,6 @@
+/bin/
+/data/words.tsv
+*.xlsx
+*.gz
+*.exe
+.vs/
